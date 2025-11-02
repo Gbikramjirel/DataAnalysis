@@ -1,0 +1,5 @@
+OrderNum,"Date Ordered",Shipcity,Shipstate,Shipzip
+1001,"March 31, 2003",ATLANTA,GA,30314
+1007,"April 02, 2003",AUSTIN,TX,78710
+1011,"April 03, 2003",ATLANTA,GA,30311
+1014,"April 04, 2003",AUSTIN,TX,78710
